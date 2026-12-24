@@ -1,2 +1,2 @@
-:HL["/_next/static/chunks/262zkl6adpzp9.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"LxFzm2RhrKOTxBzv5mlDY"}
+:HL["/_next/static/chunks/370r1ocphv2he.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"hZT3sQ5_w6Sk4WX1beCTW"}
